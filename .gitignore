@@ -1,0 +1,9 @@
+weights/
+run/
+out/
+data/
+results/
+*.safetensors
+*.pyc
+__pycache__/
+sft2000-weights.zip
