@@ -1,0 +1,16 @@
+{
+ "model": "/kaggle/input/models/qwen-lm/qwen-3/transformers/1.7b/1",
+ "n": 2000,
+ "epochs": 1.0,
+ "seconds": 825.5509085655212,
+ "train_loss": 0.348447265625,
+ "tokens_per_s": 795.874601048729,
+ "seq_stats": {
+  "mean": 328.5175,
+  "max": 1012,
+  "truncated": 0,
+  "total_tokens": 657035
+ },
+ "gpu": "Tesla T4",
+ "dtype": "torch.float16"
+}

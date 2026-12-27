@@ -1,0 +1,1 @@
+# Inference uses the preinstalled organiser stack. Training pins are in training_versions.txt.
